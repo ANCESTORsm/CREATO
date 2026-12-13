@@ -209,5 +209,5 @@ The server logs each step of batch processing:
 
 ## 📝 License
 
-MIT
+All rights reserved. See [LICENSE](../LICENSE).
 

@@ -30,3 +30,7 @@ backend/                  REST API: auth, photo analysis, saved sessions, subscr
 2. **iOS app:** open `PhotoSelector.xcodeproj` in Xcode, set `APIConfig.baseURL` in `PhotoSelector/Config.swift` to your backend address, then run on a simulator or device.
 
 See `backend/README.md` for the full API and environment setup.
+
+## License
+
+© 2025-2026 Ata Mert Değirmenci. All rights reserved. This code is shared for portfolio purposes only; see [LICENSE](LICENSE).
