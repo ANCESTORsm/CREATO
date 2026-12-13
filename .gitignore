@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Xcode user data and build output
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Secrets and dependencies (backend has its own .gitignore too)
+.env
+.env.*
+!env.example
+node_modules/
+
+# Archives / old exports
+*.zip
